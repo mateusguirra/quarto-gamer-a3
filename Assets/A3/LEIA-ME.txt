@@ -1,0 +1,39 @@
+QUARTO GAMER — A3 Computação Gráfica e Realidade Virtual
+=========================================================
+
+COMO USAR (Unity 6 ou 2022.3 LTS, template "Universal 3D" ou "3D (Built-In)")
+
+1. Crie um projeto novo no Unity Hub.
+2. Arraste esta pasta "A3" inteira para dentro da janela Project (pasta Assets).
+3. Espere o Unity importar e compilar (barra de progresso no canto inferior direito).
+4. No menu de cima, clique em:  A3 > Montar cena do Quarto Gamer
+5. Selecione o objeto "Jogo" na Hierarchy e troque os nomes da equipe no componente HUD.
+6. Aperte Play e clique na tela do jogo.
+
+CONTROLES
+  WASD / setas  andar           Shift   correr
+  Mouse         olhar           Espaço  pular / levantar
+  E             interagir       Tab     mostrar/esconder objetivos
+  Esc           pausar / soltar o mouse
+
+INTERAÇÕES (6)
+  Interruptor ao lado da porta  -> luz do quarto
+  Controle branco na mesa       -> LED
+  Monitores                     -> computador
+  Cadeira gamer / pufe          -> sentar
+  Persiana                      -> abrir / fechar
+
+O QUE TEM NA PASTA
+  Modelos/QuartoGamer.fbx   modelo exportado do Blender (a3_quarto_gamer.blend)
+  Texturas/                 texturas originais (telas, pôsteres, madeira, tapete)
+  Scripts/                  scripts C# do jogo
+  Editor/A3SceneBuilder.cs  monta a cena automaticamente (menu A3)
+
+SE ALGO DER ERRADO
+  - Erro sobre "Input System": Edit > Project Settings > Player > Other Settings >
+    Active Input Handling = Both. O Unity reinicia.
+  - Tudo rosa/magenta: o projeto foi criado com um template diferente (HDRP).
+    Use o template "Universal 3D" ou "3D (Built-In Render Pipeline)".
+  - Mudou o modelo no Blender? Exporte de novo como QuartoGamer.fbx
+    (File > Export > FBX, "Apply Scalings: FBX All", Forward -Z, Up Y),
+    substitua o arquivo em Modelos/ e rode o menu A3 de novo.
