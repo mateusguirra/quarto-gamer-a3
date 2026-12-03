@@ -10,13 +10,12 @@ Ambiente virtual imersivo em primeira pessoa: um quarto gamer modelado no **Blen
 
 ## Equipe
 
-| Integrante | Participação |
+| Integrante | RA |
 | --- | --- |
-| [Nome 1] | [o que fez] |
+| Mateus Guirra | 12724135176 |
 | [Nome 2] | [o que fez] |
 | [Nome 3] | [o que fez] |
-| [Nome 4] | [o que fez] |
-| [Nome 5] | [o que fez] |
+
 
 ## Interações
 
