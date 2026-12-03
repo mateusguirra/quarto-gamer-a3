@@ -14,7 +14,7 @@ Ambiente virtual imersivo em primeira pessoa: um quarto gamer modelado no **Blen
 | --- | --- |
 | Mateus Guirra | 12724135176 |
 | João Luiz Nunes Neto | 12724114136 |
-| Jorge Eduardo P. O. Filho | [o que fez] |
+| Jorge Eduardo P. O. Filho | 12724126154 |
 
 
 ## Interações
