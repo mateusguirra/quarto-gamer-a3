@@ -46,3 +46,10 @@ crashlytics-build.properties
 # Sistema operacional
 .DS_Store
 Thumbs.db
+
+# Builds para Mac
+*.app
+
+# Backups automáticos do Blender
+*.blend1
+*.blend2
