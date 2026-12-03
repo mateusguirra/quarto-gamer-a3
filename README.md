@@ -13,8 +13,8 @@ Ambiente virtual imersivo em primeira pessoa: um quarto gamer modelado no **Blen
 | Integrante | RA |
 | --- | --- |
 | Mateus Guirra | 12724135176 |
-| [Nome 2] | [o que fez] |
-| [Nome 3] | [o que fez] |
+| João Luiz Nunes Neto | 12724114136 |
+| Jorge Eduardo P. O. Filho | [o que fez] |
 
 
 ## Interações
